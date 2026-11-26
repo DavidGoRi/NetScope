@@ -7,6 +7,7 @@
 ![Windows | Linux | macOS | Android](https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS%20%7C%20Android-informational)
 ![No dependencies](https://img.shields.io/badge/dependencies-none-success)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
 
 **Find every device on your local network, find out what it is and spot the risky ones, in about ten seconds and without administrator rights.**
 
@@ -192,6 +193,17 @@ tools/           demo generator, .pyz and PyInstaller builds, release notes,
 ## Responsible use
 
 Only scan networks you own or are authorised to audit. NetScope enforces private address ranges and a host limit, and every check is something an ordinary client does (ping, a TCP connection, an HTTP GET, a discovery query), but on a network that is not yours even that may be against the rules.
+
+## Author
+
+<!-- author-section -->
+Built by **David Gómez Rivas**, IT support & systems technician. **Open to work** in IT support or systems administration (on-site or remote).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_G%C3%B3mez_Rivas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) [![Email](https://img.shields.io/badge/Email-david.gm.ri%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:david.gm.ri@gmail.com) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Support_me-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
+
+If this project saves you time, you can [support it on Ko-fi](https://ko-fi.com/davidgmri). It is completely optional and the project will stay free. A ⭐ helps too!
+
+More projects at [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## License
 

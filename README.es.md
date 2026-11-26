@@ -9,6 +9,7 @@ NetScope recorre una red privada y te dice qué es cada dispositivo: *"LG webOS 
 ### ▶ [Abrir la demo](https://davidgori.github.io/NetScope/?lang=es)
 
 ![Recorrido por el panel de NetScope](docs/demo.gif)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
 
 ## Qué detecta
 
@@ -72,6 +73,17 @@ Las demás opciones (`--cidr`, `--ports`, `--quick`, `--json`, `--fail-on`…) e
 ## Uso responsable
 
 Escanea solo redes que sean tuyas o que tengas permiso para revisar.
+
+## Autor
+
+<!-- author-section -->
+Hecho por **David Gómez Rivas**, técnico de soporte IT y sistemas. **Disponible para trabajar** en soporte IT o administración de sistemas (presencial o remoto).
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-David_G%C3%B3mez_Rivas-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/david-gomez-rivas-6026501b7/) [![Email](https://img.shields.io/badge/Email-david.gm.ri%40gmail.com-EA4335?logo=gmail&logoColor=white)](mailto:david.gm.ri@gmail.com) [![Ko-fi](https://img.shields.io/badge/Ko--fi-Ap%C3%B3yame-FF5E5B?logo=kofi&logoColor=white)](https://ko-fi.com/davidgmri)
+
+Si este proyecto te ahorra tiempo, puedes [apoyarlo en Ko-fi](https://ko-fi.com/davidgmri). Es totalmente opcional: seguirá siendo gratis. Una ⭐ también ayuda.
+
+Más proyectos en [github.com/DavidGoRi](https://github.com/DavidGoRi).
 
 ## Licencia
 
